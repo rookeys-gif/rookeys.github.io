@@ -1254,3 +1254,268 @@ footer {
         padding-left: 18px;
     }
 }
+
+
+/* ==========================================
+   16. ABOUT AND CORRESPONDENCE
+   ========================================== */
+
+
+/* Interior page introduction */
+
+.identity-introduction {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 48px 0 64px;
+    text-align: center;
+}
+
+.identity-introduction h1 {
+    font-size: clamp(42px, 7vw, 76px);
+    margin: 14px 0 18px;
+}
+
+.identity-subtitle {
+    font-family: var(--font-heading);
+    font-size: clamp(22px, 3vw, 28px);
+    font-style: italic;
+    color: var(--forest-olive);
+}
+
+.identity-introduction::after {
+    content: '';
+    display: block;
+    width: 48px;
+    height: 1px;
+    background-color: var(--muted-sage);
+    margin: 32px auto 0;
+}
+
+
+/* Personal introduction */
+
+.about-feature {
+    display: grid;
+    grid-template-columns: 4fr 5fr;
+    align-items: center;
+    gap: 48px;
+    padding-bottom: 64px;
+}
+
+.about-feature figure img {
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+}
+
+.about-feature h2 {
+    margin: 12px 0 24px;
+}
+
+.about-copy p {
+    margin-bottom: 20px;
+}
+
+
+/* The personal endeavor */
+
+.about-section {
+    border-top: var(--divider);
+    padding: 36px 0 64px;
+}
+
+.about-reading {
+    max-width: var(--reading-width);
+    margin: 24px auto 0;
+}
+
+.about-reading h2 {
+    margin-bottom: 24px;
+}
+
+
+/* Landscapes of inspiration */
+
+.inspiration-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    margin-top: 32px;
+}
+
+.inspiration-card {
+    min-width: 0;
+}
+
+.inspiration-card img {
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+}
+
+.inspiration-card h3 {
+    margin-top: 16px;
+    margin-bottom: 8px;
+    font-size: 30px;
+}
+
+.inspiration-card p {
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+
+/* Temporary regional image placeholders */
+
+.region-placeholder {
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    background: #D9DDCF;
+}
+
+.inspiration-card .region-placeholder img {
+    width: 38px;
+    height: 54px;
+    aspect-ratio: auto;
+    object-fit: contain;
+}
+
+
+/* Closing statement */
+
+.identity-closing {
+    text-align: center;
+    border-top: var(--divider);
+    padding: 64px 0;
+}
+
+.identity-closing h2 {
+    font-style: italic;
+    margin-bottom: 20px;
+}
+
+.identity-closing p {
+    max-width: 560px;
+    margin: 0 auto 24px;
+}
+
+
+/* Contact page */
+
+.contact-feature {
+    display: grid;
+    grid-template-columns: 2fr 3fr;
+    align-items: center;
+    gap: 56px;
+    padding-bottom: 64px;
+}
+
+.contact-feature figure img {
+    width: 100%;
+    max-height: 520px;
+    object-fit: contain;
+}
+
+.contact-copy h2 {
+    margin-bottom: 24px;
+}
+
+.contact-details {
+    border-top: var(--divider);
+    margin-top: 32px;
+    padding-top: 24px;
+}
+
+.contact-label {
+    display: block;
+    font-family: var(--font-label);
+    font-size: 11px;
+    letter-spacing: 1.6px;
+    text-transform: uppercase;
+    color: var(--muted-sage);
+    margin-bottom: 8px;
+}
+
+.contact-location {
+    font-family: var(--font-label);
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    margin-top: 24px;
+}
+
+.contact-email {
+    overflow-wrap: anywhere;
+    font-family: var(--font-heading);
+    font-size: 24px;
+}
+
+.contact-pending {
+    font-style: italic;
+    font-size: 14px;
+}
+
+
+/* Active navigation */
+
+.site-nav a[aria-current="page"] {
+    text-decoration: underline;
+    text-underline-offset: 6px;
+}
+
+
+/* Responsive adjustments */
+
+@media (max-width: 768px) {
+
+    .about-feature,
+    .contact-feature {
+        gap: 28px;
+    }
+
+    .inspiration-grid {
+        gap: 16px;
+    }
+
+    .inspiration-card h3 {
+        font-size: 26px;
+    }
+
+    .identity-introduction {
+        padding: 32px 0 48px;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .about-feature,
+    .contact-feature,
+    .inspiration-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-feature figure img {
+        aspect-ratio: 4 / 3;
+    }
+
+    .contact-feature figure img {
+        max-height: 360px;
+    }
+
+    .inspiration-card img,
+    .region-placeholder {
+        aspect-ratio: 4 / 3;
+    }
+
+    .inspiration-card .region-placeholder img {
+        aspect-ratio: auto;
+    }
+
+    .identity-closing {
+        padding: 40px 0;
+    }
+
+    .about-section {
+        padding-bottom: 40px;
+    }
+}
