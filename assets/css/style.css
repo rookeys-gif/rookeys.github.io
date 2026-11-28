@@ -530,6 +530,7 @@ footer > p:first-child,
     }
 }
 
+
 /* Hide unfinished homepage sections */
 
 #featured-photograph:not(:has(img)),
