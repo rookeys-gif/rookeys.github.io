@@ -989,3 +989,268 @@ footer {
         flex-wrap: wrap;
     }
 }
+
+
+/* ==========================================
+   15. THE FIELD JOURNAL
+   ========================================== */
+
+
+/* Journal introduction */
+
+.journal-introduction {
+    max-width: var(--reading-width);
+    margin: 0 auto;
+    padding: 48px 0 64px;
+    text-align: center;
+}
+
+.journal-introduction h1 {
+    font-size: clamp(42px, 7vw, 76px);
+    margin: 12px 0 18px;
+}
+
+.journal-subtitle {
+    font-family: var(--font-heading);
+    font-size: 27px;
+    font-style: italic;
+    color: var(--forest-olive);
+}
+
+.journal-introduction::after {
+    content: '';
+    display: block;
+    width: 48px;
+    height: 1px;
+    background-color: var(--muted-sage);
+    margin: 32px auto 0;
+}
+
+
+/* Featured journal entry */
+
+.journal-featured-entry {
+    padding: 32px 0 64px;
+    border-top: var(--divider);
+}
+
+.journal-featured-image {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+}
+
+.journal-featured-copy {
+    max-width: 760px;
+    padding-top: 28px;
+}
+
+.journal-featured-copy h2 {
+    font-size: clamp(34px, 5vw, 52px);
+    margin: 12px 0 20px;
+}
+
+.entry-meta {
+    font-family: var(--font-label);
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--muted-sage);
+}
+
+
+/* Journal archive */
+
+.journal-archive {
+    padding: 32px 0 64px;
+    border-top: var(--divider);
+}
+
+.journal-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 24px 0 40px;
+}
+
+.journal-filter {
+    padding: 9px 14px;
+    background: transparent;
+    border: 1px solid var(--lichen);
+    color: var(--forest-olive);
+    font-family: var(--font-label);
+    font-size: 11px;
+    letter-spacing: 0.7px;
+    cursor: pointer;
+    transition: background 250ms ease,
+                color 250ms ease;
+}
+
+.journal-filter:hover,
+.journal-filter.active {
+    background-color: var(--forest-olive);
+    border-color: var(--forest-olive);
+    color: var(--parchment);
+}
+
+.journal-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 48px 28px;
+}
+
+.journal-card {
+    min-width: 0;
+}
+
+.journal-card-image {
+    display: block;
+    overflow: hidden;
+}
+
+.journal-card img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    transition: transform 500ms ease;
+}
+
+.journal-card-image:hover img {
+    transform: scale(1.025);
+}
+
+.journal-card h3 {
+    margin: 10px 0 12px;
+    font-size: 30px;
+}
+
+.journal-card h3 a {
+    text-decoration: none;
+}
+
+.journal-card h3 a:hover {
+    text-decoration: underline;
+}
+
+.journal-card p {
+    margin: 12px 0;
+    font-size: 14px;
+}
+
+.journal-card .entry-meta {
+    margin-top: 18px;
+}
+
+
+/* Individual written entries */
+
+.article-header {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 48px 0;
+    text-align: center;
+}
+
+.article-header h1 {
+    margin: 18px 0 24px;
+    font-size: clamp(40px, 6vw, 68px);
+}
+
+.article-deck {
+    font-family: var(--font-heading);
+    font-size: 25px;
+    font-style: italic;
+    line-height: 1.5;
+}
+
+.article-hero img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+}
+
+.article-hero figcaption {
+    text-align: center;
+}
+
+.article-body {
+    max-width: var(--reading-width);
+    margin: 0 auto;
+    padding: 48px 0 64px;
+    font-size: 16px;
+    line-height: 1.95;
+}
+
+.article-body > p:first-of-type::first-letter {
+    float: left;
+    font-family: var(--font-heading);
+    font-size: 76px;
+    line-height: 0.85;
+    padding: 8px 10px 0 0;
+    color: var(--forest-olive);
+}
+
+.article-body h2 {
+    margin: 40px 0 20px;
+    font-size: 36px;
+}
+
+.article-body blockquote {
+    margin: 40px 0;
+    padding: 20px 28px;
+    border-left: 1px solid var(--muted-sage);
+    font-family: var(--font-heading);
+    font-size: 28px;
+    font-style: italic;
+    line-height: 1.5;
+    color: var(--forest-olive);
+}
+
+.article-body figure {
+    margin: 40px 0;
+}
+
+.article-endmark {
+    display: block;
+    width: 30px;
+    height: 42px;
+    margin: 40px auto 0;
+    opacity: 0.75;
+}
+
+
+/* Responsive journal */
+
+@media (max-width: 600px) {
+
+    .journal-introduction {
+        padding: 32px 0 48px;
+    }
+
+    .journal-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .journal-filters {
+        gap: 8px;
+    }
+
+    .journal-filter {
+        padding: 8px 10px;
+    }
+
+    .article-header {
+        padding: 32px 0;
+    }
+
+    .article-body {
+        font-size: 15px;
+        padding: 32px 0 48px;
+    }
+
+    .article-body blockquote {
+        font-size: 23px;
+        padding-left: 18px;
+    }
+}
