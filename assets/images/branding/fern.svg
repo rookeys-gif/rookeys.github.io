@@ -1,0 +1,57 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 100 140"
+     fill="none"
+     stroke="#505844"
+     stroke-width="1.35"
+     stroke-linecap="round"
+     stroke-linejoin="round">
+
+    <!-- Central stem -->
+    <path d="M48 134 C53 104 59 58 45 7"/>
+
+    <!-- Lower leaflets -->
+    <path d="M51 111 Q13 102 9 88 Q36 91 51 111"/>
+    <path d="M51 111 Q91 99 94 85 Q65 91 51 111"/>
+
+    <path d="M52 101 Q16 92 13 79 Q36 82 52 101"/>
+    <path d="M52 101 Q88 89 90 76 Q65 82 52 101"/>
+
+    <path d="M53 91 Q19 82 17 70 Q37 73 53 91"/>
+    <path d="M53 91 Q85 79 87 67 Q64 73 53 91"/>
+
+    <!-- Middle leaflets -->
+    <path d="M54 81 Q22 72 21 61 Q38 64 54 81"/>
+    <path d="M54 81 Q82 69 83 58 Q64 64 54 81"/>
+
+    <path d="M54 71 Q25 62 24 52 Q38 55 54 71"/>
+    <path d="M54 71 Q79 59 79 49 Q63 55 54 71"/>
+
+    <path d="M53 61 Q28 52 28 43 Q39 46 53 61"/>
+    <path d="M53 61 Q76 49 75 40 Q63 46 53 61"/>
+
+    <!-- Upper leaflets -->
+    <path d="M52 51 Q31 42 32 34 Q40 37 52 51"/>
+    <path d="M52 51 Q73 39 72 31 Q61 37 52 51"/>
+
+    <path d="M50 41 Q34 32 35 25 Q41 28 50 41"/>
+    <path d="M50 41 Q69 29 68 22 Q60 28 50 41"/>
+
+    <path d="M48 31 Q37 22 39 17 Q44 20 48 31"/>
+    <path d="M48 31 Q64 19 63 14 Q55 20 48 31"/>
+
+    <!-- Leaflet veins -->
+    <g stroke-width="0.55">
+
+        <path d="M51 111 L17 94 M51 111 L86 91"/>
+        <path d="M52 101 L20 85 M52 101 L83 82"/>
+        <path d="M53 91 L24 76 M53 91 L80 73"/>
+        <path d="M54 81 L27 67 M54 81 L76 64"/>
+        <path d="M54 71 L30 58 M54 71 L72 55"/>
+        <path d="M53 61 L33 49 M53 61 L69 46"/>
+        <path d="M52 51 L36 40 M52 51 L65 37"/>
+        <path d="M50 41 L39 31 M50 41 L62 28"/>
+
+    </g>
+
+</svg>
