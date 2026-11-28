@@ -736,3 +736,256 @@ footer {
         aspect-ratio: 4 / 3;
     }
 }
+
+
+/* ==========================================
+   14. PHOTOGRAPHY AND ILLUSTRATION ARCHIVE
+   ========================================== */
+
+
+/* Reference image notices */
+
+.preview-notice {
+    max-width: 680px;
+    margin: 0 0 32px;
+    font-size: 13px;
+    font-style: italic;
+    color: var(--weathered-moss);
+}
+
+.image-credit {
+    display: block;
+    margin-top: 8px;
+    font-family: var(--font-label);
+    font-size: 10px;
+    font-weight: 400;
+    line-height: 1.6;
+    letter-spacing: 0.6px;
+    text-transform: none;
+    color: var(--muted-sage);
+}
+
+
+/* Gallery introduction */
+
+.gallery-introduction {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 48px 0 64px;
+    text-align: center;
+}
+
+.gallery-introduction h1 {
+    font-size: clamp(52px, 8vw, 88px);
+    margin: 12px 0;
+}
+
+.gallery-subtitle {
+    font-family: var(--font-heading);
+    font-size: 25px;
+    font-style: italic;
+    color: var(--forest-olive);
+}
+
+.gallery-introduction::after {
+    content: '';
+    display: block;
+    width: 48px;
+    height: 1px;
+    background-color: var(--muted-sage);
+    margin: 32px auto 0;
+}
+
+
+/* Gallery structure */
+
+.archive-section {
+    padding: 32px 0 64px;
+    border-top: var(--divider);
+}
+
+.archive-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 48px 32px;
+}
+
+.archive-plate {
+    margin: 0;
+    min-width: 0;
+}
+
+.archive-plate.featured {
+    grid-column: 1 / -1;
+    width: min(100%, 760px);
+    margin: 0 auto;
+}
+
+.plate-image {
+    display: block;
+    width: 100%;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    cursor: zoom-in;
+    overflow: hidden;
+}
+
+.plate-image img {
+    width: 100%;
+    height: auto;
+    transition: transform 500ms ease;
+}
+
+.plate-image:hover img {
+    transform: scale(1.015);
+}
+
+
+/* Specimen-inspired captions */
+
+.plate-caption {
+    padding: 20px 0 24px;
+    border-bottom: var(--divider);
+}
+
+.plate-caption h2 {
+    margin: 8px 0;
+    font-size: 32px;
+    text-transform: none;
+    letter-spacing: 0;
+}
+
+.plate-caption p {
+    font-family: var(--font-body);
+    font-size: 13px;
+    letter-spacing: 0;
+    text-transform: none;
+}
+
+.plate-number {
+    font-family: var(--font-label);
+    font-size: 11px;
+    letter-spacing: 1.8px;
+    color: var(--muted-sage);
+}
+
+.scientific-name {
+    display: block;
+    margin-bottom: 12px;
+    font-family: var(--font-heading);
+    font-size: 23px;
+    font-style: italic;
+    text-transform: none;
+    letter-spacing: 0;
+    color: var(--forest-olive);
+}
+
+
+/* Future works */
+
+.archive-note {
+    padding: 36px 0;
+    text-align: center;
+    font-family: var(--font-heading);
+    font-style: italic;
+    font-size: 24px;
+}
+
+.return-navigation {
+    padding: 24px 0 48px;
+    text-align: center;
+}
+
+
+/* Image lightbox */
+
+.lightbox {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    width: 100%;
+    max-width: none;
+    height: 100%;
+    max-height: none;
+    margin: 0;
+    padding: 30px;
+    border: 0;
+    background: #20251F;
+    color: #F3F0E7;
+}
+
+.lightbox[open] {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.lightbox::backdrop {
+    background: rgba(0, 0, 0, 0.85);
+}
+
+.lightbox figure {
+    width: 100%;
+    text-align: center;
+}
+
+.lightbox-image {
+    display: block;
+    max-width: 100%;
+    max-height: 78vh;
+    width: auto;
+    height: auto;
+    margin: 0 auto;
+    object-fit: contain;
+}
+
+.lightbox-caption {
+    margin-top: 16px;
+    color: #F3F0E7;
+    text-align: center;
+}
+
+.lightbox-close {
+    position: absolute;
+    top: 16px;
+    right: 20px;
+    padding: 8px 14px;
+    border: 1px solid #BDBFAF;
+    background: transparent;
+    color: #F3F0E7;
+    font-family: var(--font-label);
+    font-size: 12px;
+    cursor: pointer;
+}
+
+
+/* Mobile galleries */
+
+@media (max-width: 600px) {
+
+    .archive-grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+    }
+
+    .gallery-introduction {
+        padding: 32px 0 40px;
+    }
+
+    .plate-caption h2 {
+        font-size: 28px;
+    }
+
+    .lightbox {
+        padding: 18px;
+    }
+
+    .lightbox-image {
+        max-height: 72vh;
+    }
+
+    .footer-links {
+        flex-wrap: wrap;
+    }
+}
