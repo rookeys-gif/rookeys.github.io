@@ -1520,3 +1520,325 @@ footer {
     }
 }
 
+
+/* ==========================================
+   17. FINAL RESPONSIVE REFINEMENTS
+   ========================================== */
+
+
+/* Consistent sizing */
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 24px;
+    -webkit-text-size-adjust: 100%;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+figure {
+    margin: 0;
+}
+
+button,
+input,
+textarea,
+select {
+    font: inherit;
+}
+
+
+/* Prevent content overflow */
+
+.collection-card,
+.archive-plate,
+.journal-card,
+.inspiration-card,
+.about-copy,
+.contact-copy,
+.journal-content {
+    min-width: 0;
+}
+
+p,
+figcaption,
+h1,
+h2,
+h3 {
+    overflow-wrap: break-word;
+}
+
+
+/* Consistent photographic presentation */
+
+.collection-image,
+.journal-card-image,
+.about-feature figure,
+.inspiration-card {
+    min-width: 0;
+}
+
+.collection-image img {
+    object-fit: cover;
+    object-position: center;
+}
+
+
+/* Consistent editorial labels */
+
+.section-label,
+.eyebrow,
+.plate-number,
+.entry-meta,
+.contact-label {
+    font-family: "Jost", sans-serif;
+    font-size: 11px;
+    font-weight: 400;
+    line-height: 1.6;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: #666B5C;
+}
+
+
+/* More readable image credits */
+
+.image-credit,
+.collection-card .image-credit {
+    color: #626657;
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+
+/* Interior reading widths */
+
+.reading-content,
+.article-body,
+.about-reading {
+    max-width: 680px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.reading-content p,
+.article-body p,
+.about-reading p {
+    line-height: 1.85;
+}
+
+
+/* Consistent footer navigation */
+
+.footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 12px 24px;
+    margin-top: 24px;
+}
+
+.footer-links a {
+    font-family: "Jost", sans-serif;
+    font-size: 11px;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    text-decoration: none;
+    color: #414838;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+
+/* Active navigation */
+
+.site-nav a[aria-current="page"] {
+    text-decoration: underline;
+    text-underline-offset: 6px;
+}
+
+
+/* Tablet layout */
+
+@media (max-width: 900px) {
+
+    .collection-grid,
+    .archive-grid,
+    .journal-grid {
+        column-gap: 24px;
+    }
+
+    .about-feature,
+    .contact-feature {
+        gap: 32px;
+    }
+}
+
+
+/* Mobile layout */
+
+@media (max-width: 600px) {
+
+    .site-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 12px;
+    }
+
+    .site-logo img {
+        width: 28px;
+        height: 40px;
+    }
+
+    .site-nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: flex-end;
+        gap: 14px;
+    }
+
+    .site-nav a {
+        font-size: 10px;
+        letter-spacing: 1px;
+        padding: 10px 0;
+    }
+
+    #introduction h1 {
+        font-size: clamp(32px, 8vw, 48px);
+        letter-spacing: 2px;
+        line-height: 1.15;
+    }
+
+    #introduction p {
+        font-size: 17px;
+    }
+
+    #featured-photograph figure > img {
+        aspect-ratio: 4 / 3;
+        object-fit: cover;
+    }
+
+    #statement {
+        padding-top: 40px;
+        padding-bottom: 40px;
+    }
+
+    #statement h2 {
+        font-size: clamp(28px, 7vw, 36px);
+    }
+
+    .collection-grid,
+    .archive-grid,
+    .journal-grid,
+    .inspiration-grid,
+    .journal-feature,
+    .about-feature,
+    .contact-feature {
+        grid-template-columns: 1fr;
+        gap: 36px;
+    }
+
+    .collection-card img {
+        aspect-ratio: 3 / 4;
+    }
+
+    .collection-card.landscape img {
+        aspect-ratio: 4 / 3;
+    }
+
+    .section-heading {
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-bottom: 24px;
+    }
+
+    .section-label,
+    .eyebrow {
+        font-size: 10px;
+        letter-spacing: 1px;
+    }
+
+    .gallery-introduction h1,
+    .journal-introduction h1,
+    .identity-introduction h1,
+    .article-header h1 {
+        font-size: clamp(36px, 8vw, 52px);
+        line-height: 1.15;
+    }
+
+    .article-body,
+    .reading-content {
+        font-size: 15px;
+        line-height: 1.85;
+    }
+
+    .journal-feature figure img {
+        aspect-ratio: 4 / 3;
+        object-fit: cover;
+    }
+
+    .footer-links {
+        gap: 12px 18px;
+    }
+}
+
+
+/* Very small mobile screens */
+
+@media (max-width: 360px) {
+
+    .site-nav {
+        gap: 9px;
+    }
+
+    .site-nav a {
+        font-size: 9px;
+        letter-spacing: 0.7px;
+    }
+
+    #introduction h1 {
+        letter-spacing: 1px;
+    }
+
+    .footer-description {
+        font-size: 9px;
+        letter-spacing: 0.8px;
+    }
+}
+
+
+/* Respect reduced-motion preferences */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+
+    .collection-card img,
+    .journal-card img,
+    .plate-image img {
+        transform: none !important;
+    }
+}
