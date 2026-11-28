@@ -538,3 +538,9 @@ footer > p:first-child,
 #field-journal:not(:has(.journal-feature)) {
     display: none;
 }
+
+/* Temporarily hide unfinished sections */
+
+[hidden] {
+    display: none !important;
+}
