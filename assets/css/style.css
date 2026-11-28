@@ -1520,20 +1520,3 @@ footer {
     }
 }
 
-/* About page — individual image positioning */
-
-.about-feature figure img {
-    object-position: center center;
-}
-
-.inspiration-card:nth-child(1) img {
-    object-position: center center;
-}
-
-.inspiration-card:nth-child(2) img {
-    object-position: center center;
-}
-
-.inspiration-card:nth-child(3) img {
-    object-position: center center;
-}
