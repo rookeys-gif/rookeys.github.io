@@ -529,3 +529,11 @@ footer > p:first-child,
         animation: none !important;
     }
 }
+
+/* Hide unfinished homepage sections */
+
+#featured-photograph:not(:has(img)),
+#collections:not(:has(.collection-card)),
+#field-journal:not(:has(.journal-feature)) {
+    display: none;
+}
