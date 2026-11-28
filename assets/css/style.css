@@ -1,28 +1,531 @@
 
 /* ==========================================
-   WEBSITE GLOBAL STYLES
+   THE NATURAL WORLD
+   Naturalist Editorial Academia
+   Global Stylesheet
    ========================================== */
 
-/* 01. Design variables */
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@400;500;600&family=Lora:ital,wght@0,400;0,500;1,400&display=swap');
 
-/* 02. Global settings */
 
-/* 03. Typography */
+/* 01. DESIGN VARIABLES
+   ========================================== */
 
-/* 04. Header and navigation */
+:root {
 
-/* 05. Homepage */
+    /* Color palette */
 
-/* 06. Photography collections */
+    --parchment: #F3F0E7;
+    --deep-woodland: #32392D;
+    --forest-olive: #414838;
+    --weathered-moss: #666B5C;
+    --muted-sage: #737866;
+    --lichen: #BDBFAF;
 
-/* 07. Illustration collections */
+    /* Typography */
 
-/* 08. Field journal */
+    --font-heading: 'Cormorant Garamond', Georgia, serif;
+    --font-body: 'Lora', Georgia, serif;
+    --font-label: 'Jost', Arial, sans-serif;
 
-/* 09. About and contact */
+    /* Layout dimensions */
 
-/* 10. Footer */
+    --content-width: 1100px;
+    --reading-width: 680px;
+    --page-padding: clamp(24px, 5vw, 72px);
 
-/* 11. Interactive elements */
+    /* Spacing */
 
-/* 12. Responsive design */
+    --space-xs: 8px;
+    --space-sm: 16px;
+    --space-md: 32px;
+    --space-lg: 64px;
+    --space-xl: 96px;
+
+    /* Borders and transitions */
+
+    --divider: 1px solid var(--lichen);
+    --transition: 250ms ease;
+}
+
+
+/* 02. GLOBAL SETTINGS
+   ========================================== */
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background-color: var(--parchment);
+    color: var(--weathered-moss);
+    font-family: var(--font-body);
+    font-size: 16px;
+    line-height: 1.85;
+    -webkit-font-smoothing: antialiased;
+}
+
+main {
+    max-width: var(--content-width);
+    margin: 0 auto;
+    padding: 0 var(--page-padding);
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+figure {
+    margin: 0;
+}
+
+::selection {
+    background-color: #D6D9CA;
+    color: var(--deep-woodland);
+}
+
+
+/* 03. TYPOGRAPHY
+   ========================================== */
+
+h1,
+h2,
+h3,
+h4 {
+    margin: 0;
+    font-family: var(--font-heading);
+    font-weight: 500;
+    color: var(--deep-woodland);
+    line-height: 1.15;
+}
+
+h1 {
+    font-size: clamp(38px, 5.5vw, 68px);
+}
+
+h2 {
+    font-size: clamp(32px, 4vw, 46px);
+}
+
+h3 {
+    font-size: clamp(25px, 3vw, 34px);
+}
+
+h4 {
+    font-size: 24px;
+}
+
+p {
+    margin: 0 0 1.2em;
+}
+
+a {
+    color: var(--forest-olive);
+    text-decoration-thickness: 1px;
+    text-underline-offset: 4px;
+    transition: color var(--transition);
+}
+
+a:hover {
+    color: var(--deep-woodland);
+}
+
+a:focus-visible,
+button:focus-visible {
+    outline: 2px solid var(--forest-olive);
+    outline-offset: 5px;
+}
+
+figcaption,
+.caption,
+.eyebrow,
+.section-label {
+    font-family: var(--font-label);
+    font-size: 11px;
+    font-weight: 400;
+    letter-spacing: 1.6px;
+    text-transform: uppercase;
+    color: var(--muted-sage);
+    line-height: 1.7;
+}
+
+.eyebrow,
+.section-label {
+    margin-bottom: var(--space-sm);
+}
+
+figcaption {
+    margin-top: var(--space-sm);
+}
+
+hr {
+    border: 0;
+    border-top: var(--divider);
+    margin: var(--space-lg) 0;
+}
+
+
+/* 04. HEADER AND NAVIGATION
+   ========================================== */
+
+.site-header {
+    max-width: var(--content-width);
+    margin: 0 auto;
+    padding: 28px var(--page-padding);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-md);
+}
+
+.site-logo {
+    display: inline-flex;
+    align-items: center;
+    color: var(--forest-olive);
+    text-decoration: none;
+}
+
+.site-logo svg {
+    width: 34px;
+    height: 48px;
+}
+
+.site-nav {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.site-nav a {
+    font-family: var(--font-label);
+    font-size: 12px;
+    font-weight: 400;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    text-decoration: none;
+    color: var(--forest-olive);
+}
+
+.site-nav a:hover {
+    text-decoration: underline;
+}
+
+
+/* 05. HOMEPAGE INTRODUCTION
+   ========================================== */
+
+#introduction {
+    text-align: center;
+    padding: 48px 0 56px;
+}
+
+#introduction h1 {
+    text-transform: uppercase;
+    letter-spacing: 0.09em;
+    font-weight: 500;
+}
+
+#introduction p {
+    margin: 15px 0 0;
+    font-family: var(--font-heading);
+    font-size: clamp(19px, 2.5vw, 26px);
+    font-style: italic;
+    color: var(--weathered-moss);
+}
+
+#introduction::after {
+    content: '';
+    display: block;
+    width: 48px;
+    height: 1px;
+    background-color: var(--muted-sage);
+    margin: 32px auto 0;
+}
+
+
+/* 06. FEATURED PHOTOGRAPH
+   ========================================== */
+
+#featured-photograph img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+}
+
+#featured-photograph figcaption {
+    text-align: center;
+}
+
+
+/* 07. PERSONAL STATEMENT
+   ========================================== */
+
+#statement {
+    max-width: var(--reading-width);
+    margin: 0 auto;
+    padding: 64px 0;
+    text-align: center;
+}
+
+#statement h2 {
+    margin-bottom: 22px;
+    color: var(--forest-olive);
+}
+
+#statement p {
+    max-width: 560px;
+    margin: 0 auto;
+}
+
+
+/* 08. COLLECTIONS
+   ========================================== */
+
+#collections:not(:empty) {
+    padding: 32px 0 64px;
+    border-top: var(--divider);
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: var(--space-sm);
+    margin-bottom: 30px;
+}
+
+.collection-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 40px 28px;
+}
+
+.collection-card {
+    display: block;
+    text-decoration: none;
+}
+
+.collection-image {
+    overflow: hidden;
+}
+
+.collection-card img {
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    transition: transform 500ms ease;
+}
+
+.collection-card.landscape img {
+    aspect-ratio: 4 / 3;
+}
+
+.collection-card:hover img {
+    transform: scale(1.025);
+}
+
+.collection-card h3 {
+    margin-top: 15px;
+    color: var(--forest-olive);
+}
+
+.collection-card p {
+    margin: 5px 0 0;
+    font-size: 13px;
+    color: var(--weathered-moss);
+}
+
+
+/* 09. FIELD JOURNAL
+   ========================================== */
+
+#field-journal:not(:empty) {
+    border-top: var(--divider);
+    padding: 32px 0 64px;
+}
+
+.journal-feature {
+    display: grid;
+    grid-template-columns: 2fr 3fr;
+    align-items: center;
+    gap: 40px;
+}
+
+.journal-feature img {
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+}
+
+.journal-feature h2 {
+    margin-bottom: 16px;
+}
+
+.text-link {
+    display: inline-block;
+    font-family: var(--font-label);
+    font-size: 11px;
+    letter-spacing: 1.8px;
+    text-transform: uppercase;
+    text-decoration: none;
+    padding-bottom: 3px;
+    border-bottom: 1px solid var(--forest-olive);
+}
+
+
+/* 10. INTERIOR PAGES
+   ========================================== */
+
+.page-heading {
+    padding: 48px 0;
+    text-align: center;
+}
+
+.page-heading p {
+    max-width: var(--reading-width);
+    margin: 16px auto 0;
+}
+
+.reading-content {
+    max-width: var(--reading-width);
+    margin: 0 auto;
+    padding-bottom: var(--space-lg);
+}
+
+.reading-content h2,
+.reading-content h3 {
+    margin-top: var(--space-md);
+    margin-bottom: var(--space-sm);
+}
+
+
+/* 11. FOOTER
+   ========================================== */
+
+footer {
+    max-width: calc(var(--content-width) - 2 * var(--page-padding));
+    margin: 0 auto;
+    padding: 48px 24px;
+    border-top: var(--divider);
+    text-align: center;
+}
+
+footer > p:first-child,
+.footer-statement {
+    font-family: var(--font-heading);
+    font-size: 30px;
+    font-style: italic;
+    color: var(--forest-olive);
+    margin-bottom: 16px;
+}
+
+.footer-description,
+.footer-links,
+.footer-copyright {
+    font-family: var(--font-label);
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--muted-sage);
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    margin-top: 24px;
+}
+
+
+/* 12. RESPONSIVE DESIGN
+   ========================================== */
+
+@media (max-width: 768px) {
+
+    .site-header {
+        padding-top: 20px;
+        padding-bottom: 20px;
+    }
+
+    .site-nav {
+        gap: 18px;
+    }
+
+    .site-nav a {
+        font-size: 10px;
+        letter-spacing: 1.2px;
+    }
+
+    #introduction {
+        padding: 36px 0 40px;
+    }
+
+    #statement {
+        padding: 48px 0;
+    }
+
+    .collection-grid {
+        gap: 28px 16px;
+    }
+
+    .journal-feature {
+        gap: 24px;
+    }
+
+    footer {
+        margin-left: var(--page-padding);
+        margin-right: var(--page-padding);
+    }
+}
+
+@media (max-width: 480px) {
+
+    body {
+        font-size: 14px;
+    }
+
+    #introduction h1 {
+        letter-spacing: 0.045em;
+    }
+
+    .collection-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .journal-feature {
+        grid-template-columns: 1fr;
+    }
+
+    .section-heading {
+        flex-wrap: wrap;
+    }
+
+    .site-nav {
+        flex-wrap: wrap;
+        justify-content: flex-end;
+        gap: 10px 14px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        transition: none !important;
+        animation: none !important;
+    }
+}
